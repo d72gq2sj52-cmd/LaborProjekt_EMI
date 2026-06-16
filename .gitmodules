@@ -1,0 +1,3 @@
+[submodule "hateful_memes"]
+	path = hateful_memes
+	url = https://huggingface.co/datasets/neuralcatcher/hateful_memes

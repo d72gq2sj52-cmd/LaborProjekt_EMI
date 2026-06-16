@@ -1,0 +1,1 @@
+TOTAL_FRAC = 1.0
