@@ -1,1 +1,2 @@
 TOTAL_FRAC = 1.0
+SEED = 42
