@@ -2,6 +2,7 @@
 torch>=2.0.0
 torchvision>=0.15.0
 transformers>=4.30.0
+sentence-transformers>=2.2.0
 
 # Data Processing & Utilities
 numpy>=1.24.0
