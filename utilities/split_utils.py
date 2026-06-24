@@ -2,7 +2,6 @@ import json
 from pathlib import Path
 
 import pandas as pd
-from sklearn.model_selection import train_test_split
 
 
 def read_jsonl(path):
@@ -13,36 +12,6 @@ def read_jsonl(path):
             if line:
                 rows.append(json.loads(line))
     return pd.DataFrame(rows)
-
-def sample_dataframe_stratified(dataframe, fraction, seed):
-    if dataframe is None or fraction is None:
-        return dataframe
-
-    fraction = float(fraction)
-
-    if fraction >= 1.0:
-        return dataframe.reset_index(drop=True)
-
-    if fraction <= 0.0:
-        return dataframe.iloc[0:0].copy().reset_index(drop=True)
-
-    if (
-        "label" in dataframe.columns
-        and dataframe["label"].notna().all()
-        and dataframe["label"].nunique() > 1
-    ):
-        try:
-            sampled_dataframe, _ = train_test_split(
-                dataframe,
-                train_size=fraction,
-                random_state=seed,
-                stratify=dataframe["label"],
-            )
-            return sampled_dataframe.reset_index(drop=True)
-        except ValueError:
-            return dataframe.sample(frac=fraction, random_state=seed).reset_index(drop=True)
-
-    return dataframe.sample(frac=fraction, random_state=seed).reset_index(drop=True)
 
 def load_local_splits(raw_dir, seed, dev_fallback_fraction=0.2):
     raw_dir = Path(raw_dir)
@@ -119,7 +88,6 @@ def normalize_split_dataframe(split_dataframe, image_root):
 def prepare_splits(
     raw_dir,
     image_root,
-    total_fraction,
     seed,
     dev_fallback_fraction=0.2,
 ):
@@ -135,9 +103,5 @@ def prepare_splits(
     train_dataframe = normalize_split_dataframe(train_dataframe, image_root)
     dev_dataframe = normalize_split_dataframe(dev_dataframe, image_root)
     test_dataframe = normalize_split_dataframe(test_dataframe, image_root) if test_dataframe is not None else None
-
-    train_dataframe = sample_dataframe_stratified(train_dataframe, total_fraction, seed)
-    dev_dataframe = sample_dataframe_stratified(dev_dataframe, total_fraction, seed)
-    test_dataframe = sample_dataframe_stratified(test_dataframe, total_fraction, seed)
 
     return train_dataframe, dev_dataframe, test_dataframe
