@@ -1,0 +1,19 @@
+{
+  "seed": 2026,
+  "model_path": "models/cross_attention_seed_2026/cross_attention_model_seed_2026.pt",
+  "accuracy": 0.6404907975460122,
+  "auc": 0.7144821099091928,
+  "precision": 0.7083333333333334,
+  "recall": 0.43256997455470736,
+  "f1": 0.5371248025276462,
+  "confusion_matrix": [
+    [
+      352,
+      70
+    ],
+    [
+      223,
+      170
+    ]
+  ]
+}

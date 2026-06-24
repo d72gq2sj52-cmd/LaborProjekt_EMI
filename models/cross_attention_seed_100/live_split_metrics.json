@@ -1,0 +1,19 @@
+{
+  "seed": 100,
+  "model_path": "models/cross_attention_seed_100/cross_attention_model_seed_100.pt",
+  "accuracy": 0.6736196319018405,
+  "auc": 0.7356282334213669,
+  "precision": 0.7228070175438597,
+  "recall": 0.5241730279898219,
+  "f1": 0.6076696165191741,
+  "confusion_matrix": [
+    [
+      343,
+      79
+    ],
+    [
+      187,
+      206
+    ]
+  ]
+}

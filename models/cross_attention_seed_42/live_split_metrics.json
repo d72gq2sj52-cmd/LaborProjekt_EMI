@@ -1,19 +1,19 @@
 {
   "seed": 42,
-  "model_path": "cross_attention_model_seed_42.pt",
-  "accuracy": 0.6466257668711657,
-  "auc": 0.740102263545699,
-  "precision": 0.7464788732394366,
-  "recall": 0.40458015267175573,
-  "f1": 0.5247524752475248,
+  "model_path": "models/cross_attention_seed_42/cross_attention_model_seed_42.pt",
+  "accuracy": 0.6355828220858896,
+  "auc": 0.7370120473210087,
+  "precision": 0.7264150943396226,
+  "recall": 0.39185750636132316,
+  "f1": 0.509090909090909,
   "confusion_matrix": [
     [
-      368,
-      54
+      364,
+      58
     ],
     [
-      234,
-      159
+      239,
+      154
     ]
   ]
 }
