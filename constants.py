@@ -1,5 +1,4 @@
-TOTAL_FRAC = 1.0
-SEED = 42
+SEED = 2026
 SEEDS = [ 42, 100, 2026 ]
 DATA_DIR = "hateful_memes"
 FEATURE_DIR = "features"
