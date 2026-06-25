@@ -81,7 +81,7 @@ Alle Werte sind F1 bzw. Accuracy über 3 Seeds auf dem Test-Set als Mittelwert u
 | Strategie       | Ø Accuracy       | Ø F1             |
 |-----------------|------------------|------------------|
 | Early Fusion    | 0.626 ± 0.019    | 0.533 ± 0.035    |
-| Late Fusion     | 0.674 **(TODO Thimo)**           | 0.607      **(TODO Thimo)**      |
+| Late Fusion     | 0.655 ± 0.006    | 0.600 ± 0.004    |
 | Cross Attention | 0.650 ± 0.017    | 0.551 ± 0.042    |
 
 ---
@@ -92,7 +92,7 @@ Alle drei Fusionsstrategien übertreffen die unimodalen Baselines, was die Stär
 
 Cross Attention erzielt über drei Seeds konsistent bessere Werte als Early Fusion, was die Vorteile einer dynamischen Interaktion der Modalitäten zeigt.
 
-Late Fusion erreicht mit Seed 42 die höchsten Werte (0.674 Accuracy, 0.607 F1), ... **(TODO Thimo)**
+Late Fusion erreicht im Mittel über drei Seeds die besten Ergebnisse. Der stärkste Einzellauf ergibt sich bei Seed 2026 mit einer Accuracy von 0.660 und einem F1-Score von 0.604.
 
 Early Fusion ist die einfachste Variante und liefert solide Ergebnisse, bleibt aber hinter den aufwändigeren Methoden zurück. 
 
