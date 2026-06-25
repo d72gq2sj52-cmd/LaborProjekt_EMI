@@ -190,3 +190,4 @@ ipython_config.py
 *.npz
 /features
 /baseline_features
+/features_late_fusion
